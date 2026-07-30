@@ -9,8 +9,8 @@ A responsive Admin Dashboard built with **HTML** and **CSS**, featuring CSS Grid
 ---
 
 ## 🛠 Technologies Used
-- **HTML5** ![HTML](https://readmebadge.vercel.app/badges/html.svg)
-- **CSS3** ![CSS](https://readmebadge.vercel.app/badges/css.svg)
+![HTML](https://readmebadge.vercel.app/badges/html.svg)
+![CSS](https://readmebadge.vercel.app/badges/css.svg)
 - **Google Fonts**: Lato, Inter
 
 ---
